@@ -52,7 +52,7 @@ El componente `ModoClaro` actúa como un disparador que propaga los cambios a tr
 ### Data Fetching
 El componente `PostsList` encapsula la lógica de comunicación con el servidor, transformando los datos brutos de la API en una interfaz de usuario pulida.manteniendo el código de la landing page (`App.jsx`) limpio y enfocado en la estructura.
 
-##🧠 Lógica de Implementación
+## 🧠 Lógica de Implementación
 Gestión de Estados :
 
 `posts`: Un estado de tipo Array que almacena la fuente de verdad de los datos.
