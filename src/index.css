@@ -1,0 +1,26 @@
+:root {
+  --gold-primary: #D4AF37;
+  --dark-bg: #121212;
+  --dark-card: #1E1E1E;
+  --text-main: #FAFAFA;
+  --bg-main: var(--dark-bg);
+}
+
+.light-mode {
+  --bg-main: #f8f9fa; /* Gris muy muy claro tipo Bootstrap */
+  --dark-card: #817401;
+  --text-main: #212529; /* Casi negro para lectura */
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/*  variables reactivas */
+.card-custom {
+  background-color: var(--dark-card);
+  border: 1px solid var(--gold-primary);
+  color: var(--text-main);
+}
