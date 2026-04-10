@@ -1,5 +1,4 @@
-// src/components/ThemeSwitcher.jsx
-const ThemeSwitcher = ({ isDarkMode, toggleMode }) => {
+const ModoClaro = ({ isDarkMode, toggleMode }) => {
   return (
     <button 
       onClick={toggleMode} 
@@ -23,4 +22,4 @@ const ThemeSwitcher = ({ isDarkMode, toggleMode }) => {
   );
 };
 
-export default ThemeSwitcher;
+export default ModoClaro;
